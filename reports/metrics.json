@@ -1,0 +1,50 @@
+{
+  "best_model": "lightgbm",
+  "excluded_features": {
+    "duration": "only known after the call (target leakage)"
+  },
+  "n_train": 32950,
+  "n_test": 8238,
+  "test_rate": 0.1126,
+  "test_roc_auc": 0.8139,
+  "test_pr_auc": 0.4931,
+  "test_brier": 0.0741,
+  "lift_top_10pct": 4.81,
+  "lift_top_20pct": 3.32,
+  "share_of_subscribers_in_top_20pct": 0.6638,
+  "permutation_importance_pr_auc": {
+    "nr.employed": 0.1082,
+    "contact": 0.0212,
+    "euribor3m": 0.0209,
+    "campaign": 0.0131,
+    "cons.conf.idx": 0.0127,
+    "days_since_last_contact": 0.0123,
+    "poutcome": 0.0119,
+    "month": 0.0104,
+    "day_of_week": 0.0083,
+    "never_contacted": 0.0079
+  },
+  "leaderboard": [
+    {
+      "model": "lightgbm",
+      "cv_roc_auc": 0.796,
+      "cv_roc_auc_std": 0.0041,
+      "cv_pr_auc": 0.4685,
+      "cv_brier": 0.0772
+    },
+    {
+      "model": "logistic_regression",
+      "cv_roc_auc": 0.789,
+      "cv_roc_auc_std": 0.0066,
+      "cv_pr_auc": 0.4494,
+      "cv_brier": 0.0789
+    },
+    {
+      "model": "baseline_prior",
+      "cv_roc_auc": 0.5,
+      "cv_roc_auc_std": 0.0,
+      "cv_pr_auc": 0.1127,
+      "cv_brier": 0.1
+    }
+  ]
+}

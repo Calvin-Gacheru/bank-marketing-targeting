@@ -1,0 +1,57 @@
+# Reproducible pipeline: `dvc repro` reruns only stages whose inputs changed;
+# `dvc metrics show` / `dvc metrics diff` compare runs across commits.
+stages:
+  data:
+    cmd: python -m bankmkt.data
+    deps:
+    - src/bankmkt/data.py
+    - src/bankmkt/validate.py
+    outs:
+    - data/raw/bank-additional-full.csv
+  eda:
+    cmd: python -m bankmkt.eda
+    deps:
+    - src/bankmkt/eda.py
+    - data/raw/bank-additional-full.csv
+    outs:
+    - reports/eda_segments.png:
+        cache: false
+    - reports/eda_timeline.png:
+        cache: false
+    metrics:
+    - reports/eda_summary.json:
+        cache: false
+  train:
+    cmd: python -m bankmkt.train
+    deps:
+    - src/bankmkt/train.py
+    - data/raw/bank-additional-full.csv
+    outs:
+    - models/propensity_model.joblib
+    - models/test_predictions.csv
+    - models/reference_features.csv
+    metrics:
+    - reports/metrics.json:
+        cache: false
+  temporal:
+    cmd: python -m bankmkt.temporal
+    deps:
+    - src/bankmkt/temporal.py
+    - reports/metrics.json
+    outs:
+    - reports/temporal_drift.png:
+        cache: false
+    metrics:
+    - reports/temporal.json:
+        cache: false
+  targeting:
+    cmd: python -m bankmkt.targeting
+    deps:
+    - src/bankmkt/targeting.py
+    - models/test_predictions.csv
+    outs:
+    - reports/profit_curve.png:
+        cache: false
+    metrics:
+    - reports/targeting.json:
+        cache: false

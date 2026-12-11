@@ -1,0 +1,24 @@
+# Minimum acceptable model quality. CI fails if any gate is not met.
+# Thresholds sit a few points below current performance to allow normal variance
+# while catching real regressions. Change them only through a reviewed PR.
+gates:
+- description: ROC-AUC on held-out test
+  file: reports/metrics.json
+  metric: test_roc_auc
+  op: '>='
+  threshold: 0.78
+- description: PR-AUC on held-out test
+  file: reports/metrics.json
+  metric: test_pr_auc
+  op: '>='
+  threshold: 0.42
+- description: Brier score (calibration)
+  file: reports/metrics.json
+  metric: test_brier
+  op: <=
+  threshold: 0.085
+- description: Campaign profit on test (EUR)
+  file: reports/targeting.json
+  metric: policy.profit
+  op: '>='
+  threshold: 40000

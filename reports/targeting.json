@@ -1,0 +1,117 @@
+{
+  "value_per_sale_eur": 100.0,
+  "cost_per_client_eur": 8.0,
+  "break_even_probability": 0.08,
+  "test_clients": 8238,
+  "policy": {
+    "calls": 2300,
+    "share_called": 0.2792,
+    "profit": 48600.0,
+    "profit_call_everyone": 26896.0,
+    "subscribers_reached": 670,
+    "subscribers_total": 928,
+    "conversion_rate_called": 0.2913
+  },
+  "perfect_foresight_profit": 85376.0,
+  "sensitivity": [
+    {
+      "value": 50,
+      "cost": 4,
+      "calls": 2300,
+      "share_called": 0.2792,
+      "profit": 24300.0,
+      "profit_call_everyone": 13448.0,
+      "subscribers_reached": 670,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.2913
+    },
+    {
+      "value": 50,
+      "cost": 8,
+      "calls": 1306,
+      "share_called": 0.1585,
+      "profit": 18802.0,
+      "profit_call_everyone": -19504.0,
+      "subscribers_reached": 585,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.4479
+    },
+    {
+      "value": 50,
+      "cost": 15,
+      "calls": 919,
+      "share_called": 0.1116,
+      "profit": 10365.0,
+      "profit_call_everyone": -77170.0,
+      "subscribers_reached": 483,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.5256
+    },
+    {
+      "value": 100,
+      "cost": 4,
+      "calls": 5692,
+      "share_called": 0.6909,
+      "profit": 62032.0,
+      "profit_call_everyone": 59848.0,
+      "subscribers_reached": 848,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.149
+    },
+    {
+      "value": 100,
+      "cost": 8,
+      "calls": 2300,
+      "share_called": 0.2792,
+      "profit": 48600.0,
+      "profit_call_everyone": 26896.0,
+      "subscribers_reached": 670,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.2913
+    },
+    {
+      "value": 100,
+      "cost": 15,
+      "calls": 1339,
+      "share_called": 0.1625,
+      "profit": 38815.0,
+      "profit_call_everyone": -30770.0,
+      "subscribers_reached": 589,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.4399
+    },
+    {
+      "value": 200,
+      "cost": 4,
+      "calls": 8071,
+      "share_called": 0.9797,
+      "profit": 152716.0,
+      "profit_call_everyone": 152648.0,
+      "subscribers_reached": 925,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.1146
+    },
+    {
+      "value": 200,
+      "cost": 8,
+      "calls": 5692,
+      "share_called": 0.6909,
+      "profit": 124064.0,
+      "profit_call_everyone": 119696.0,
+      "subscribers_reached": 848,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.149
+    },
+    {
+      "value": 200,
+      "cost": 15,
+      "calls": 2518,
+      "share_called": 0.3057,
+      "profit": 98830.0,
+      "profit_call_everyone": 62030.0,
+      "subscribers_reached": 683,
+      "subscribers_total": 928,
+      "conversion_rate_called": 0.2712
+    }
+  ]
+}

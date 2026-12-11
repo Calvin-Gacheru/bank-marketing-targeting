@@ -1,0 +1,25 @@
+{
+  "train_period": "2008-05 \u2192 2009-05",
+  "train_rows": 36224,
+  "train_rate": 0.0671,
+  "recalibration_months": [
+    "2009-06",
+    "2009-07"
+  ],
+  "recalibration_rows": 893,
+  "holdout_period": "2009-08 \u2192 2010-11",
+  "holdout_rows": 4071,
+  "holdout_rate": 0.4616,
+  "holdout_roc_auc": 0.6146,
+  "holdout_pr_auc": 0.5671,
+  "mean_predicted_before_recalibration": 0.1399,
+  "mean_predicted_after_recalibration": 0.351,
+  "brier_before": 0.3427,
+  "brier_after": 0.254,
+  "retrained_weighted_roc_auc": 0.5909,
+  "retrained_weighted_pr_auc": 0.5455,
+  "retrained_weighted_brier": 0.3325,
+  "client_only_roc_auc": 0.6743,
+  "client_only_pr_auc": 0.64,
+  "brier_constant_rate_baseline": 0.257
+}

@@ -1,0 +1,139 @@
+{
+  "n_reference": 5000,
+  "n_current": 1500,
+  "features_drifting": [
+    "nr.employed",
+    "euribor3m",
+    "emp.var.rate",
+    "cons.conf.idx",
+    "score",
+    "cons.price.idx",
+    "month",
+    "poutcome",
+    "previous",
+    "job",
+    "age"
+  ],
+  "features_to_watch": [
+    "contact",
+    "education",
+    "campaign"
+  ],
+  "overall_status": "drift",
+  "mean_score_reference": 0.1143,
+  "mean_score_current": 0.4558,
+  "features": [
+    {
+      "feature": "nr.employed",
+      "type": "numeric",
+      "psi": 8.9593,
+      "ref_mean": 5166.0462,
+      "cur_mean": 5014.7017,
+      "status": "drift"
+    },
+    {
+      "feature": "euribor3m",
+      "type": "numeric",
+      "psi": 7.6964,
+      "ref_mean": 3.5924,
+      "cur_mean": 0.8065,
+      "status": "drift"
+    },
+    {
+      "feature": "emp.var.rate",
+      "type": "numeric",
+      "psi": 7.1451,
+      "ref_mean": 0.0574,
+      "cur_mean": -2.3569,
+      "status": "drift"
+    },
+    {
+      "feature": "cons.conf.idx",
+      "type": "numeric",
+      "psi": 6.1737,
+      "ref_mean": -40.5821,
+      "cur_mean": -35.183,
+      "status": "drift"
+    },
+    {
+      "feature": "score",
+      "type": "numeric",
+      "psi": 5.595,
+      "ref_mean": 0.1143,
+      "cur_mean": 0.4558,
+      "status": "drift"
+    },
+    {
+      "feature": "cons.price.idx",
+      "type": "numeric",
+      "psi": 3.9139,
+      "ref_mean": 93.5702,
+      "cur_mean": 93.2317,
+      "status": "drift"
+    },
+    {
+      "feature": "month",
+      "type": "categorical",
+      "psi": 1.5056,
+      "ref_mean": 0.3278,
+      "cur_mean": 0.0533,
+      "status": "drift"
+    },
+    {
+      "feature": "poutcome",
+      "type": "categorical",
+      "psi": 0.7979,
+      "ref_mean": 0.857,
+      "cur_mean": 0.478,
+      "status": "drift"
+    },
+    {
+      "feature": "previous",
+      "type": "numeric",
+      "psi": 0.712,
+      "ref_mean": 0.1836,
+      "cur_mean": 0.8547,
+      "status": "drift"
+    },
+    {
+      "feature": "job",
+      "type": "categorical",
+      "psi": 0.5938,
+      "ref_mean": 0.2512,
+      "cur_mean": 0.2987,
+      "status": "drift"
+    },
+    {
+      "feature": "age",
+      "type": "numeric",
+      "psi": 0.309,
+      "ref_mean": 39.8134,
+      "cur_mean": 43.2533,
+      "status": "drift"
+    },
+    {
+      "feature": "contact",
+      "type": "categorical",
+      "psi": 0.2416,
+      "ref_mean": 0.6436,
+      "cur_mean": 0.852,
+      "status": "watch"
+    },
+    {
+      "feature": "education",
+      "type": "categorical",
+      "psi": 0.1599,
+      "ref_mean": 0.2932,
+      "cur_mean": 0.3867,
+      "status": "watch"
+    },
+    {
+      "feature": "campaign",
+      "type": "numeric",
+      "psi": 0.1422,
+      "ref_mean": 2.5628,
+      "cur_mean": 1.7847,
+      "status": "watch"
+    }
+  ]
+}

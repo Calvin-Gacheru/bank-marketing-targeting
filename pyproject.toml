@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bank-marketing-targeting"
+version = "1.0.0"
+description = "Who should a bank call? Calibrated propensity models, out-of-time validation and profit-optimal targeting on real telemarketing data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "prometheus-fastapi-instrumentator>=7",
+    "pandera>=0.20",
+    "pyyaml",
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "joblib",
+    "matplotlib",
+    "lightgbm>=4",
+    "fastapi>=0.110",
+    "uvicorn[standard]",
+    "pydantic>=2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx", "ruff>=0.5"]
+mlops = ["mlflow>=2.14", "dvc>=3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["static/*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E402", "B905", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
